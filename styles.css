@@ -1,0 +1,121 @@
+:root {
+  --noche: #050b24;
+  --azul-profundo: #0a1a4a;
+  --azul-estrella: #4aa3ff;
+  --hielo: #cfe8ff;
+  --texto: #e9f3ff;
+  --texto-suave: #b4cbe8;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: "Lexend", "Segoe UI", Arial, sans-serif;
+  font-weight: 300;
+  line-height: 1.75;
+  color: var(--texto);
+  background-color: var(--noche);
+  /* Tu imagen de referencia como fondo fijo */
+  background-image: linear-gradient(rgba(5, 11, 36, .35), rgba(5, 11, 36, .55)), url("fondo.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+/* Barra superior */
+.barra {
+  position: sticky; top: 0; z-index: 10;
+  display: flex; flex-wrap: wrap; gap: .5rem 1.5rem;
+  justify-content: space-between; align-items: center;
+  padding: .9rem 1.5rem;
+  background: rgba(5, 11, 36, .78);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid rgba(74, 163, 255, .25);
+}
+.barra a { color: var(--texto); text-decoration: none; }
+.barra nav { display: flex; gap: 1.25rem; }
+.barra nav a:hover { color: var(--azul-estrella); }
+.marca { font-weight: 600; color: var(--hielo); }
+
+/* Secciones */
+main { max-width: 52rem; margin: 0 auto; padding: 0 1.5rem; }
+section { padding: 4rem 0; }
+section + section { border-top: 1px solid rgba(74, 163, 255, .2); }
+
+h1, h2 { font-weight: 600; line-height: 1.2; color: var(--hielo); }
+h1 { font-size: clamp(2.2rem, 7vw, 3.75rem); margin: 1rem 0; }
+h2 { font-size: clamp(1.5rem, 4vw, 2.1rem); margin: 0 0 1rem; }
+p { max-width: 62ch; color: var(--texto); }
+strong { font-weight: 600; color: var(--hielo); }
+em { color: var(--azul-estrella); font-style: normal; font-weight: 400; }
+
+/* Portada */
+.hero { text-align: center; padding-top: 5rem; }
+.hero p { margin-inline: auto; }
+.lead { font-size: 1.15rem; color: var(--texto-suave); }
+.infinito { width: min(22rem, 80%); height: auto; }
+.botones { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; margin-top: 2rem; }
+
+.boton {
+  padding: .8rem 1.6rem;
+  border-radius: 999px;
+  background: var(--azul-estrella);
+  color: var(--noche);
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 0 22px rgba(74, 163, 255, .55);
+}
+.boton.secundario {
+  background: transparent;
+  color: var(--hielo);
+  border: 1.5px solid var(--azul-estrella);
+  box-shadow: none;
+}
+.boton:hover { background: var(--hielo); color: var(--noche); }
+
+/* Autismo + constelación */
+.dos-columnas { display: grid; gap: 2rem; align-items: center; }
+@media (min-width: 720px) { .dos-columnas { grid-template-columns: 1.4fr 1fr; } }
+.constelacion { width: 100%; max-width: 20rem; justify-self: center; filter: drop-shadow(0 0 8px rgba(74, 163, 255, .7)); }
+
+/* Rasgos */
+.rasgos { margin: 0; display: grid; gap: 1.5rem; }
+.rasgos div { padding-left: 1.25rem; border-left: 3px solid var(--azul-estrella); }
+.rasgos dt { font-weight: 600; color: var(--hielo); }
+.rasgos dd { margin: .25rem 0 0; max-width: 62ch; color: var(--texto-suave); }
+
+/* Acompañar */
+.lista { padding: 0; margin: 0 0 2rem; list-style: none; display: grid; gap: .9rem; }
+.lista li { position: relative; padding-left: 2rem; max-width: 62ch; }
+.lista li::before {
+  content: ""; position: absolute; left: .35rem; top: .7em;
+  width: .6rem; height: .6rem; border-radius: 50%;
+  background: var(--hielo); box-shadow: 0 0 10px 3px var(--azul-estrella);
+}
+.nota {
+  padding: 1rem 1.25rem;
+  background: rgba(10, 26, 74, .7);
+  border: 1px solid rgba(74, 163, 255, .35);
+  border-radius: 12px;
+  color: var(--texto-suave);
+}
+
+footer {
+  text-align: center; padding: 2rem 1.5rem 3rem;
+  background: rgba(5, 11, 36, .8);
+  border-top: 1px solid rgba(74, 163, 255, .25);
+  color: var(--texto-suave); font-size: .9rem;
+}
+footer p { margin: 0 auto; }
+
+/* Accesibilidad */
+a:focus-visible { outline: 3px solid var(--hielo); outline-offset: 3px; border-radius: 6px; }
+
+.estrella { animation: titilar 4s ease-in-out infinite; }
+@keyframes titilar { 50% { opacity: .35; } }
+@media (prefers-reduced-motion: reduce) {
+  .estrella { animation: none; }
+  html { scroll-behavior: auto; }
+}

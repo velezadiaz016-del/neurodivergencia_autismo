@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mentes y corazones azules en constelación · Neurodivergencia y autismo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="barra">
+    <a class="marca" href="#inicio">Mentes y corazones azules en constelación</a>
+    <nav aria-label="Principal">
+      <a href="#neurodivergencia">Neurodivergencia</a>
+      <a href="#autismo">Autismo</a>
+      <a href="#acompanar">Acompañar</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <svg class="infinito" viewBox="0 0 200 120" role="img" aria-label="Símbolo del infinito, emblema de la neurodiversidad">
+        <defs>
+          <linearGradient id="brillo" x1="0" x2="1">
+            <stop offset="0" stop-color="#3b8bff"/>
+            <stop offset="0.5" stop-color="#d6ecff"/>
+            <stop offset="1" stop-color="#3b8bff"/>
+          </linearGradient>
+          <filter id="halo" x="-30%" y="-30%" width="160%" height="160%">
+            <feGaussianBlur stdDeviation="4" result="b"/>
+            <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+          </filter>
+        </defs>
+        <path d="M100,60 C130,15 190,15 190,60 C190,105 130,105 100,60 C70,15 10,15 10,60 C10,105 70,105 100,60 Z"
+              fill="none" stroke="url(#brillo)" stroke-width="6" stroke-linecap="round" filter="url(#halo)"/>
+        <circle cx="100" cy="60" r="3.5" fill="#fff" class="estrella"/>
+      </svg>
+      <h1>Cada mente funciona a su manera</h1>
+      <p class="lead">Una guía sobre la neurodivergencia, con especial atención al autismo.</p>
+      <p class="botones">
+        <a class="boton" href="#autismo">Conocer el autismo</a>
+        <a class="boton secundario" href="#acompanar">Cómo acompañar</a>
+      </p>
+    </section>
+
+    <section id="neurodivergencia">
+      <h2>¿Qué es la neurodivergencia?</h2>
+      <p>La neurodiversidad reconoce que los cerebros humanos varían de forma natural, igual que otras características de las personas. Una persona neurodivergente es aquella cuyo cerebro funciona de manera distinta a lo que se considera típico.</p>
+      <p>Esto incluye, entre otras, el <strong>autismo</strong>, el <strong>TDAH</strong>, la <strong>dislexia</strong>, la <strong>dispraxia</strong> y el <strong>síndrome de Tourette</strong>. No son fallas: son formas diferentes de percibir, aprender y relacionarse.</p>
+    </section>
+
+    <section id="autismo" class="dos-columnas">
+      <div>
+        <h2>El autismo</h2>
+        <p>El autismo es una condición del neurodesarrollo que acompaña a la persona toda la vida. Influye en cómo se comunica, cómo se relaciona y cómo procesa lo que siente y percibe.</p>
+        <p>Se habla de <em>espectro</em> porque no hay dos personas autistas iguales: no es una línea de “poco a mucho”, sino muchos perfiles distintos, como las estrellas de una constelación.</p>
+      </div>
+      <svg class="constelacion" viewBox="0 0 240 200" aria-hidden="true">
+        <g stroke="#4aa3ff" stroke-opacity=".5" stroke-width="1.2" fill="none">
+          <polyline points="20,150 70,90 120,110 170,50 220,80"/>
+          <polyline points="120,110 140,170 190,150"/>
+        </g>
+        <g fill="#d6ecff">
+          <circle cx="20" cy="150" r="3"/><circle cx="70" cy="90" r="5" class="estrella"/>
+          <circle cx="120" cy="110" r="4"/><circle cx="170" cy="50" r="6" class="estrella"/>
+          <circle cx="220" cy="80" r="3"/><circle cx="140" cy="170" r="4"/><circle cx="190" cy="150" r="3"/>
+        </g>
+      </svg>
+    </section>
+
+    <section aria-labelledby="rasgos">
+      <h2 id="rasgos">Rasgos frecuentes</h2>
+      <dl class="rasgos">
+        <div><dt>Comunicación social</dt><dd>Puede costar interpretar ironías, gestos o turnos de conversación. Algunas personas hablan poco o usan otros sistemas para comunicarse. Estos sistemas o esfuerzo para comunicarse puede resultar agotador e incluso agobiante.</dd></div>
+        <div><dt>Intereses profundos</dt><dd>Pasión intensa y detallada por temas concretos, con gran capacidad de concentración.</dd></div>
+        <div><dt>Rutinas</dt><dd>La previsibilidad da calma. Los cambios inesperados pueden resultar agotadores.</dd></div>
+        <div><dt>Sensibilidad sensorial</dt><dd>Luces, ruidos, texturas u olores pueden sentirse mucho más intensos, o menos, que para otras personas.</dd></div>
+        <div><dt>Stimming</dt><dd>Movimientos o sonidos repetitivos que ayudan a regular emociones y sensaciones.</dd></div>
+      </dl>
+    </section>
+
+    <section id="acompanar">
+      <h2>Cómo acompañar</h2>
+      <ul class="lista">
+        <li>Pregunta qué necesita en vez de suponerlo.</li>
+        <li>Habla de forma clara y directa; evita frases con doble sentido.</li>
+        <li>Avisa con tiempo de los cambios de plan.</li>
+        <li>Reduce ruidos, luces fuertes y multitudes cuando sea posible.</li>
+        <li>Respeta el stimming: no lo corrijas ni lo escondas.</li>
+        <li>Escucha sin juzgar. Cada persona sabe cómo vive su autismo.</li>
+        <li>No usas palabras como "usas tu condición de escusa" o "te aprovechas de tu condición" cuando no sabes por todo lo que debe enfrentar y como se siente al respecto</li>
+      </ul>
+      <p class="nota">Sobre el lenguaje: muchas personas prefieren “persona autista”, otras “persona con autismo”. Lo más respetuoso es preguntarle a cada una.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Información educativa. No reemplaza una evaluación ni el consejo de profesionales de la salud.</p>
+  </footer>
+
+</body>
+</html>
